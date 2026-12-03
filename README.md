@@ -17,5 +17,5 @@ Everything i know about coding are learned by myself, looking for official guide
 
 
 <p align="left">
-[![My Skills](https://skillicons.dev/icons?i=arch,astro,babel,bash,azure,bitbucket,bootstrap,bun,cs,cloudflare,css,debian,discordjs,docker,dotnet,eclipse,electron,express,git,github,gitlab,gmail,grafana,gtml,idea,linux,mysql,nestjs,nextjs,nginx,nodejs,notion,npm,py,react,ts,vscode&perline=5)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=arch,astro,babel,bash,azure,bitbucket,bootstrap,bun,cs,cloudflare,css,debian,discordjs,docker,dotnet,eclipse,electron,express,git,github,gitlab,gmail,grafana,gtml,idea,linux,mysql,nestjs,nextjs,nginx,nodejs,notion,npm,py,react,ts,vscode&theme=dark)](https://skillicons.dev)
 </p>
